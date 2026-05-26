@@ -1,0 +1,19 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "bad-bundle",
+    "subject": "Hash too short",
+    "purpose": "audit-evidence",
+    "created_at": "2026-05-27T08:00:00Z",
+    "creator": "test@example.com"
+  },
+  "items": [
+    {
+      "id": "x",
+      "path": "content/x.md",
+      "media_type": "text/markdown",
+      "sha256": "deadbeef",
+      "size_bytes": 64
+    }
+  ]
+}

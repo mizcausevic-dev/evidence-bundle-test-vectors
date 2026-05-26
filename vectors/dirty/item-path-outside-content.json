@@ -1,0 +1,19 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "bad-bundle",
+    "subject": "Item path escapes content/",
+    "purpose": "audit-evidence",
+    "created_at": "2026-05-27T08:00:00Z",
+    "creator": "test@example.com"
+  },
+  "items": [
+    {
+      "id": "outside",
+      "path": "manifest.json",
+      "media_type": "text/markdown",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000099",
+      "size_bytes": 1
+    }
+  ]
+}

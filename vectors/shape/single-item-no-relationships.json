@@ -1,0 +1,19 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "minimal-bundle",
+    "subject": "Single-item bundle with no relationships or signature",
+    "purpose": "other",
+    "created_at": "2026-05-27T08:00:00Z",
+    "creator": "demo@example.com"
+  },
+  "items": [
+    {
+      "id": "solo",
+      "path": "content/solo.md",
+      "media_type": "text/markdown",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000099",
+      "size_bytes": 42
+    }
+  ]
+}

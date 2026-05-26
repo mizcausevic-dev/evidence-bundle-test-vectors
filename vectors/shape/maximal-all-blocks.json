@@ -1,0 +1,51 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "kitchen-sink",
+    "subject": "Every optional block populated",
+    "purpose": "regulatory-submission",
+    "created_at": "2026-05-27T08:00:00Z",
+    "creator": "ci@example.com",
+    "expires_at": "2027-05-27T00:00:00Z",
+    "labels": { "auditor": "Sample Auditors LLP", "fiscal_year": "FY26" }
+  },
+  "items": [
+    {
+      "id": "doc-a",
+      "path": "content/a.md",
+      "media_type": "text/markdown",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000001",
+      "size_bytes": 100,
+      "source_uri": "https://example.com/a.md",
+      "retrieved_at": "2026-05-27T07:00:00Z",
+      "description": "Foundational document.",
+      "labels": { "section": "A" }
+    },
+    {
+      "id": "doc-b",
+      "path": "content/b.md",
+      "media_type": "text/markdown",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000002",
+      "size_bytes": 200,
+      "description": "Derived from doc-a."
+    }
+  ],
+  "relationships": [
+    { "subject": "doc-b", "predicate": "derived-from", "object": "doc-a", "note": "Manual transformation." },
+    { "subject": "doc-a", "predicate": "supersedes", "object": "https://example.com/a-v0.md" }
+  ],
+  "provenance": {
+    "agent_card_uri": "https://example.com/agent.json",
+    "tool_card_uri": "https://example.com/tool.json",
+    "prompt_provenance_uri": "https://example.com/prompt.json",
+    "otel_trace_id": "5b8aa5a2d2c872e8321cf37308d69df2",
+    "model": "gpt-4o-mini",
+    "retrieval_query": "Section A baseline"
+  },
+  "signature": {
+    "algorithm": "bls12-381-aggregate",
+    "signer": "compliance-multi-sig",
+    "value": "base64-placeholder",
+    "signed_at": "2026-05-27T08:00:00Z"
+  }
+}

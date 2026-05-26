@@ -1,0 +1,22 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "bad-bundle",
+    "subject": "Relationship to a non-existent item",
+    "purpose": "audit-evidence",
+    "created_at": "2026-05-27T08:00:00Z",
+    "creator": "test@example.com"
+  },
+  "items": [
+    {
+      "id": "real",
+      "path": "content/real.md",
+      "media_type": "text/markdown",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "size_bytes": 10
+    }
+  ],
+  "relationships": [
+    { "subject": "real", "predicate": "cites", "object": "ghost-item-that-does-not-exist" }
+  ]
+}

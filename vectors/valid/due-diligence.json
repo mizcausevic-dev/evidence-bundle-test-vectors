@@ -1,0 +1,21 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "vendor-acme-due-diligence",
+    "subject": "ACME procurement diligence packet",
+    "purpose": "due-diligence",
+    "created_at": "2026-05-15T00:00:00Z",
+    "creator": "procurement@example.com"
+  },
+  "items": [
+    {
+      "id": "soc2-report",
+      "path": "content/soc2-type2.pdf",
+      "media_type": "application/pdf",
+      "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "size_bytes": 921600,
+      "source_uri": "https://acme.example.com/trust/soc2.pdf",
+      "retrieved_at": "2026-05-15T07:00:00Z"
+    }
+  ]
+}

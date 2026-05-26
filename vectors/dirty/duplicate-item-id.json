@@ -1,0 +1,26 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "bad-bundle",
+    "subject": "Duplicate item id",
+    "purpose": "audit-evidence",
+    "created_at": "2026-05-27T08:00:00Z",
+    "creator": "test@example.com"
+  },
+  "items": [
+    {
+      "id": "dup",
+      "path": "content/a.md",
+      "media_type": "text/markdown",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "size_bytes": 1
+    },
+    {
+      "id": "dup",
+      "path": "content/b.md",
+      "media_type": "text/markdown",
+      "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "size_bytes": 2
+    }
+  ]
+}
